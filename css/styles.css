@@ -451,3 +451,11 @@ html:has(.focus-bar) { scroll-padding-top: 128px; }
 
 /* PYQ target line under a chapter (Today page lists) */
 .chap-list .target, .steps .target { display: inline-block; margin-top: 2px; font-size: .92em; color: var(--muted, inherit); }
+
+/* Step-by-step solutions under each Question bank and Set B question */
+details.answers.sol { margin: 8px 0 14px; }
+details.answers.sol > *:not(summary) { padding: 0 16px 4px 16px; }
+details.answers.sol p { margin: 6px 0; }
+details.answers.sol > ol.sol-steps { margin: 4px 0 8px; padding-left: 40px; }
+ol.sol-steps > li { margin: 0 0 6px; padding-left: 2px; line-height: 1.55; }
+ol.sol-steps > li::marker { color: var(--muted, inherit); font-weight: 650; }
